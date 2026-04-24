@@ -1,5 +1,5 @@
 import { useDispatch, useSelector } from "react-redux";
-import useGetPosts from "../../components/hooks/api/useGetPosts";
+import useGetPosts from "../hooks/api/useGetPosts";
 import Style from "./style";
 import Post from "../post";
 import { useEffect, useState } from "react";

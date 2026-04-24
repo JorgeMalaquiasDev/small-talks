@@ -1,86 +1,166 @@
-# BlahBlahPedia
+# 🧠 Small Talks
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+🇺🇸 A minimalist front-end social feed for short text posts
+🔽 🇧🇷 Versão em português abaixo
 
-## Used technologies
+---
 
-- ReactJs
-- Redux
-- Styled-components
+## 📌 About the Project
 
-## Available Scripts
+**Small Talks** is a front-end application that simulates a simple social media platform focused on short text posts.
 
-In the project directory, you can run:
+This project was originally developed as part of a **technical challenge for a job application**, and later refined to serve as a **portfolio project**, showcasing my front-end development skills at that stage of my learning journey.
 
-### `npm start`
+⚠️ The project intentionally preserves its original tech stack and structure (including older tooling like Create React App) to reflect the context in which it was built.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🎯 Purpose
 
-### `npm test`
+This project was created to:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* Practice building a **React-based UI**
+* Handle **component state and data flow**
+* Simulate **user interactions in a social feed**
+* Work with **API integration concepts (mocked or real)**
+* Structure a front-end project in a scalable way
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🚀 Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* ⚛️ React (Create React App)
+* 🎨 CSS / Styled Components *(adjust if needed)*
+* 📦 JavaScript (ES6+)
+* 🌐 Axios / Fetch *(if used)*
+* 🧩 Component-based architecture
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+> Note: Some tools used here are no longer the most modern choices, but were kept intentionally to preserve the original implementation.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## ▶️ Running the Project
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+This project uses the default setup from Create React App.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 1. Clone the repository
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+git clone https://github.com/JorgeMalaquiasDev/small-talks.git
+cd small-talks
+```
 
-## Learn More
+### 2. Install dependencies
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm install
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 3. Run the development server
 
-### Code Splitting
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The app will run at:
 
-### Analyzing the Bundle Size
+```
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 📂 Project Notes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+* This project focuses **only on the front-end layer**
+* Data may be mocked or handled locally depending on the implementation
+* No real authentication or production backend is included
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## ⚠️ Disclaimer
 
-### Deployment
+This project was built for **educational and portfolio purposes only**.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+It is not intended to represent a production-ready system, but rather a snapshot of my skills and understanding at the time it was developed.
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# 🇧🇷 Versão em Português
 
-## Credits
+## 📌 Sobre o Projeto
 
-The original prototype of this application has the name "Codeleap Network" instead of "BlahBlahPedia".
+**Small Talks** é uma aplicação front-end que simula uma rede social simples focada em postagens curtas de texto.
 
-Development by: Jorge Jociel Oliveira Malaquia  
-LinkedIn: https://www.linkedin.com/in/jorgemalaquiasdev/
+Este projeto foi originalmente desenvolvido como parte de um **desafio técnico para uma vaga**, e posteriormente adaptado para compor meu **portfólio**, representando meu nível de conhecimento naquele momento da minha jornada.
 
-Original prototype by: Codeleap  
-LinkedIn: https://www.linkedin.com/company/codeleap-uk/
+⚠️ A stack e estrutura foram mantidas propositalmente (incluindo o uso de Create React App), para preservar o contexto original de desenvolvimento.
+
+---
+
+## 🎯 Objetivo
+
+Este projeto foi criado para:
+
+* Praticar a construção de interfaces com **React**
+* Trabalhar com **estado e fluxo de dados**
+* Simular **interações de usuário em um feed**
+* Aplicar conceitos de **integração com APIs**
+* Organizar um projeto front-end de forma estruturada
+
+---
+
+## 🚀 Tecnologias Utilizadas
+
+* ⚛️ React (Create React App)
+* 🎨 CSS / Styled Components *(ajustar se necessário)*
+* 📦 JavaScript (ES6+)
+* 🌐 Axios / Fetch *(se utilizado)*
+* 🧩 Arquitetura baseada em componentes
+
+> Observação: Algumas tecnologias utilizadas hoje possuem alternativas mais modernas, mas foram mantidas para refletir fielmente o projeto original.
+
+---
+
+## ▶️ Como Executar
+
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/JorgeMalaquiasDev/small-talks.git
+cd small-talks
+```
+
+### 2. Instalar dependências
+
+```bash
+npm install
+```
+
+### 3. Rodar o projeto
+
+```bash
+npm start
+```
+
+A aplicação estará disponível em:
+
+```
+http://localhost:3000
+```
+
+---
+
+## 📂 Observações
+
+* O projeto contempla **apenas o front-end**
+* Os dados podem ser simulados/local dependendo da implementação
+* Não há backend real ou autenticação completa
+
+---
+
+## ⚠️ Aviso
+
+Este projeto foi desenvolvido com fins **educacionais e de portfólio**.
+
+Ele não representa uma aplicação pronta para produção, mas sim uma demonstração do meu aprendizado no momento em que foi construído.
